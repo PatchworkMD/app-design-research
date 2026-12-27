@@ -45,7 +45,7 @@ Publisher identity: PatchworkMD is the public brand and GitHub account. No separ
 
 Portal identity gate: the new-version flow offers an individual publisher identity. The Developer name must match a verified legal or business identity. Keep this submission on hold until OpenAI confirms whether PatchworkMD may be used as the public alias for an individually verified publisher. Do not imply a registered business or alter verified identity. This local record does not change the portal account or draft.
 
-Website: https://patchworkmd.dev/appdesignresearch/
+Website: https://patchworkmd.dev/app-design-research
 Source repository: https://github.com/PatchworkMD/app-design-research
 Support: https://x.com/patchworkmd
 Support issues: https://github.com/PatchworkMD/app-design-research/issues
